@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/tiktokauth/static/css/main.211c13c1.css",
+    "main.js": "/tiktokauth/static/js/main.87173de1.js",
+    "static/js/453.773e2f92.chunk.js": "/tiktokauth/static/js/453.773e2f92.chunk.js",
+    "index.html": "/tiktokauth/index.html",
+    "main.211c13c1.css.map": "/tiktokauth/static/css/main.211c13c1.css.map",
+    "main.87173de1.js.map": "/tiktokauth/static/js/main.87173de1.js.map",
+    "453.773e2f92.chunk.js.map": "/tiktokauth/static/js/453.773e2f92.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.211c13c1.css",
+    "static/js/main.87173de1.js"
+  ]
+}
