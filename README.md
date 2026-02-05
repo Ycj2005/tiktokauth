@@ -68,3 +68,13 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+# TikTok OAuth Integration (Mocked)
+
+Connect TikTok Ads account using a “Connect TikTok Ads Account” button
+Redirect to mock OAuth flow
+Callback page shows connecting → success → error states
+Stores fake access token in localStorage
+Redirects to dashboard after success
+Handles invalid token or missing OAuth parameters
